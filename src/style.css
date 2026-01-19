@@ -46,3 +46,85 @@ footer {
 /* ================================ */
 /* Add your CSS below this line */
 /* ================================ */
+
+main {
+  max-width: 1200px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20px;
+}
+
+header > nav {
+  display: flex;
+  gap: 20px;
+}
+
+/* Product Section */
+
+#product-grid {
+  display: grid;
+  gap: 20px;
+  flex: 1;
+  grid-template-columns: 1fr;
+}
+
+figure > img {
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+#product-section {
+  display: flex;
+  gap: 40px;
+}
+
+#sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+figcaption {
+  font-weight: bold;
+}
+
+#product-grid > li {
+  display: flex;
+  flex-direction: column;
+  gap:5px;
+}
+
+/* Media Queries */
+
+@media (min-width:768px) {
+  #product-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width:992px) {
+  #product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width:1200px) {
+  #product-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width:500px) {
+  #sidebar {
+    display: none;
+  }
+}
